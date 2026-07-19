@@ -1,0 +1,711 @@
+<script>
+console.log("JS chal raha hai");
+</script>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/style.css">
+    <title>Vior Rentals | Premium Supercar Rental</title>
+    <link rel="shortcut icon" href="assets/images/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- ══════════════ NAVBAR ══════════════ -->
+    <nav class="navbar navbar-expand-lg" id="mainNav">
+        <div class="container-lg">
+            <a class="nav-brand" href="https://viorrentals.com/">
+                <img src="assets/images/logo.png" alt="" width="80">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav mx-auto gap-1">
+                    <li class="nav-item"><a class="nav-link" href="">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="">Hire A Supercar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="">Hire A Car</a></li>
+                    <li class="nav-item"><a class="nav-link" href="">Hire A Chauffeur </a></li>
+                    <li class="nav-item"><a class="nav-link" href="">Contact</a></li>
+                </ul>
+
+                <div class="d-flex justify-content-center">
+                    <a href="r" class="nav-link btn-booknow me-2" style="border-radius: 10px;" title="Login">
+                        <i class="fa-solid fa-user-plus"></i>Register
+                    </a>
+                    <a href="" class="nav-link btn-booknow" style="border-radius: 10px;" title="Login">
+                        <i class="fa-solid fa-user-lock"></i>Login
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+    <!-- ══════════════ HERO ══════════════ -->
+    <section id="hero-section">
+        <div class="bg-image" style="background:url('assets/images/main_car.jpg') "></div>
+        <div class="gradient"></div>
+        <div class="glow"></div>
+        <div class="container-lg text-inner">
+            <p class="text-center gold">Premium Supercar Rental</p>
+            <div class="hero-header">
+                <h1 class="first">Driving A</h1>
+                <h2 class="t-gold">Feeling</h2>
+            </div>
+            <p class="sub-text">Experience the extraordinary. Rent an exclusive supercar for your wedding, celebration,
+                or spontaneous weekend of pure driving pleasure.</p>
+          <div class="search-container">
+            <form method="post" class="d-none d-md-block" action="https://viorrentals.com/search_car">
+                <div class="search-bar d-flex align-items-center shadow-lg">
+                    <div class="search-item  d-none d-md-block flex-grow-1">
+                        <label class="search-label">Make</label>
+                        <select id="make_select" name="make" class="form-select border-0 p-0 shadow-none" required="">
+                            <option value="" selected="" disabled="">Any Make</option>
+                                                            <option value="Revuelto">
+                                    LAMBORGHINI Revuelto                                </option>
+                                                            <option value="Urus">
+                                    Lamborghini Urus                                </option>
+                                                            <option value="208">
+                                    Peugeot 208                                </option>
+                                                            <option value="Golf">
+                                    Volkswagen  Golf                                </option>
+                                                    </select>
+                    </div>
+
+                    <div class="search-item d-none d-md-block flex-grow-1">
+                        <label class="search-label">Model</label>
+                        <select id="model_select" name="model" class="form-select border-0 p-0 shadow-none" required="">
+                            <option selected="" value="" disabled="">Any Model</option>
+                        </select>
+                    </div>
+                    <div class="pe-2 ps-3">
+                        <button class="btn btn-search-gold rounded-pill px-5 py-2 d-flex align-items-center" type="submit">
+                            <i class="bi bi-search me-2"></i> SEARCH CARS
+                        </button>
+                    </div>
+
+                </div>
+            </form>
+            <form method="post" class="  d-md-none" action="https://viorrentals.com/search_car">
+                <div class="search-bar d-flex align-items-center shadow-lg">
+                    <div class="d-flex d-md-none w-100">
+                        <div class="search-item  flex-grow-1">
+                            <label class="search-label">Make</label>
+                            <select id="make_select_mobile" name="make" class="form-select border-0 p-0 shadow-none" required="">
+                                <option value="" selected="" disabled="">Any Make</option>
+                                                                    <option value="Revuelto">
+                                        LAMBORGHINI Revuelto                                    </option>
+                                                                    <option value="Urus">
+                                        Lamborghini Urus                                    </option>
+                                                                    <option value="208">
+                                        Peugeot 208                                    </option>
+                                                                    <option value="Golf">
+                                        Volkswagen  Golf                                    </option>
+                                                            </select>
+                        </div>
+
+                        <div class="search-item flex-grow-1">
+                            <label class="search-label">Model</label>
+                            <select id="model_select_mobile" name="model" class="form-select border-0 p-0 shadow-none" required="">
+                                <option selected="" disabled="" value="">Any Model</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="pe-2 ps-3">
+                        <button class="btn btn-search-gold rounded-pill px-5 py-2 d-flex align-items-center" type="submit">
+                            <i class="bi bi-search me-2"></i> SEARCH CARS
+                        </button>
+                    </div>
+
+                </div>
+            </form>
+        </div>
+            <div>
+                <hr>
+            </div>
+            <div class="label-content">
+                <div class="discover text-center mb-3">Discover</div>
+                <div class="box-stats ">
+                    <div class="stat1 ">
+                        <div class="stat-val">£100</div>
+                        <div class="stat-label">Per Hour</div>
+                    </div>
+                    <div class="stat1">
+                        <div class="stat-val">£100</div>
+                        <div class="stat-label">Support</div>
+                    </div>
+                    <div class="stat1">
+                        <div class="stat-val">£100</div>
+                        <div class="stat-label">Insured</div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- fleet page -->
+    <section id="fleet" class="py-2">
+        <div class="container-fluid py-5">
+            <div class="container">
+                <div class="supercar-text text-center mb-5">
+                    <h1 class="car">HIRE A <SPAN class="highlight">SUPERCAR</SPAN> </h1>
+                    <p class="para">Experience raw power and elite performance with our world-class supercars, designed
+                        for thrill-seekers who demand speed and iconic luxury styling.
+
+
+
+
+
+
+
+                    </p>
+                </div>
+            <div class="car-container-wrapper position-relative">
+    <div class="car-container" id="carCarousel">
+        <div class="car-card">
+            <img src="assets/images/car-1.jpg" alt="car">
+            <div class="car-details p-4">
+                <div class="d-flex justify-content-between align-items-start mb-3">
+                    <div>
+                        <small class="text-dim d-block">From</small>
+                        <h3 class="price-tag">£345</h3>
+                        <small class="text-dim">Per month</small>
+                    </div>
+                    <div class="text-end">
+                        <p class="initial-payment">£4140 initial payment</p>
+                        <p class="contract-info">24 month contract</p>
+                        <p class="contract-info">5000 miles p/a</p>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <h6 class="foot">URUS <span class="highlight">LAMBORGHINI</span></h6>
+                </div>
+            </div>
+        </div>
+
+        <div class="car-card">
+            <img src="assets/images/car-2.jpg" alt="car">
+            <div class="car-details p-4">
+                <div class="d-flex justify-content-between align-items-start mb-3">
+                    <div>
+                        <small class="text-dim d-block">From</small>
+                        <h3 class="price-tag">£345</h3>
+                        <small class="text-dim">Per month</small>
+                    </div>
+                    <div class="text-end">
+                        <p class="initial-payment">£4140 initial payment</p>
+                        <p class="contract-info">24 month contract</p>
+                        <p class="contract-info">5000 miles p/a</p>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <h6 class="foot">REVUELTO <span class="highlight">LAMBORGHINI</span></h6>
+                </div>
+            </div>
+        </div>
+       <div class="car-card new2">
+                         <img src="assets/images/car-1.jpg" alt="car">
+                         <div class="car-details p-4">
+                       <div class="d-flex justify-content-between align-items-start mb-3">
+                                            <div>
+                                                <small class="text-dim d-block">From</small>
+                                                <h3 class="price-tag">£345</h3>
+                                                <small class="text-dim">Per month</small>
+                                            </div>
+                                            <div class="text-end">
+                                                <p class="initial-payment">£4140 initial paymnet</p>
+                                                <p class="contract-info">24 month contract</p>
+                                                <p class="contract-info">5000 miles p/a</p>
+                                            </div>
+                                        </div>
+                                          <div class="card-footer">
+                                            <H6 class="foot">
+                                            REVUELTO <span class="highlight">LAMBHORGHINI</span>
+                                            </h6>
+                                        </div>
+                                        </div>
+                    </div>
+    </div>
+
+    <div class="carousel-controls d-md-none">
+        <button class="prev-btn" onclick="scrollCarousel(-1)">&#10094;</button>
+        <button class="next-btn" onclick="scrollCarousel(1)">&#10095;</button>
+    </div>
+</div>
+<style>
+    /* Desktop: Normal display (assuming flex or grid) */
+.car-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Mobile: Carousel Mode */
+@media (max-width: 767px) {
+    .car-container {
+        display: flex;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        -webkit-overflow-scrolling: touch;
+        gap: 0;
+    }
+
+    .car-container::-webkit-scrollbar {
+        display: none; /* Hide scrollbar */
+    }
+
+    .car-card {
+        min-width: 100%; /* Each card takes full width */
+        scroll-snap-align: start;
+    }
+
+    .carousel-controls {
+        display: flex;
+        justify-content: space-between;
+        position: absolute;
+        top: 50%;
+        width: 100%;
+        transform: translateY(-50%);
+        pointer-events: none; /* Allows clicking through the div */
+        z-index: 10;
+    }
+
+    .carousel-controls button {
+          pointer-events: auto;
+    background: rgb(164 124 32);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 50%;
+    margin: 0 10px;
+    }
+}
+</style>
+<script>
+    function scrollCarousel(direction) {
+    const container = document.getElementById('carCarousel');
+    const scrollAmount = container.clientWidth; // Scrolls by one full card width
+    
+    if (direction === 1) {
+        container.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+    } else {
+        container.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+    }
+}
+</script>
+                
+            </div>
+
+        </div>
+
+
+
+
+    </section>
+
+    <!-- fleet 2 page -->
+    <section id="fleet2" class="py-2">
+        <div class="container-fluid py-5">
+            <div class="container">
+                <div class="supercar-text text-center mb-4">
+                    <h1 class="car">HIRE A <SPAN class="highlight">CAR</SPAN> </h1>
+                    <p class="para">Reliable and stylish vehicle rentals for every journey, providing comfort, flexibility, and top-tier maintenance for a seamless driving experience.
+
+
+
+
+
+
+
+
+
+
+
+
+                    </p>
+                </div>
+                <div class="car-container">
+                    <div class="car-card">
+                        <img src="assets/images/car-3.jpg" alt="car">
+                        <div class="car-details p-4">
+                       <div class="d-flex justify-content-between align-items-start mb-3">
+                                            <div>
+                                                <small class="text-dim d-block">From</small>
+                                                <h3 class="price-tag">£345</h3>
+                                                <small class="text-dim">Per month</small>
+                                            </div>
+                                            <div class="text-end">
+                                                <p class="initial-payment">£200 initial paymnet</p>
+                                                <p class="contract-info">24 month contract</p>
+                                                <p class="contract-info">5000 miles p/a</p>
+                                            </div>
+                                        </div>
+                                          <div class="card-footer">
+                                            <H6 class="foot">
+                                              208 <span class="highlight"> PEUGEOT</span>
+                                            </h6>
+                                        </div>
+                                        </div>
+                                      
+
+                    </div>
+                  
+
+
+
+                </div>
+                
+            </div>
+
+        </div>
+
+
+
+
+    </section>
+
+    <!-- fleet page -->
+    <section id="fleet" class="py-2">
+        <div class="container-fluid py-5">
+            <div class="container">
+                <div class="supercar-text text-center mb-5">
+                    <h1 class="car">Chauffeur <SPAN class="highlight">Driven</SPAN> </h1>
+                    <p class="para">Experience raw power and elite performance with our world-class supercars, designed
+                        for thrill-seekers who demand speed and iconic luxury styling.
+
+
+
+
+
+
+
+                    </p>
+                </div>
+                <div class="car-container">
+                    <div class="car-card">
+                        <img src="assets/images/car-4.jpg" alt="car">
+                        <div class="car-details p-4">
+                       <div class="d-flex justify-content-between align-items-start mb-3">
+                                            <div>
+                                                <small class="text-dim d-block">From</small>
+                                                <h3 class="price-tag">£300</h3>
+                                                <small class="text-dim">Per month</small>
+                                            </div>
+                                            <div class="text-end">
+                                                <p class="initial-payment">£4140 initial paymnet</p>
+                                                <p class="contract-info">24 month contract</p>
+                                                <p class="contract-info">5000 miles p/a</p>
+                                            </div>
+                                        </div>
+                                          <div class="card-footer">
+                                            <H6 class="foot">
+                                               GOLF <span class="highlight"> VOLKSWAGON</span>
+                                            </h6>
+                                        </div>
+                                        </div>
+                                      
+
+                    </div>
+                
+
+
+
+                </div>
+                
+            </div>
+
+        </div>
+
+
+
+
+    </section>
+    <section id="experience">
+        <div class="car-image2" style="background:url('assets/images/car.png')center/cover no-repeat; "></div>
+        <div class="container py-5 ">
+            <div class="ecp text-center m-3">
+            <div class=" perfect ">Perfect For Every Moment</div>
+                   <h1 class="car ">Celebrate In <SPAN class="highlight">Style</SPAN> </h1>
+                   <p class="sub-text mb-5">From intimate proposals to grand celebrations, Vior transforms every occasion into an extraordinary experience.</p>
+        </div>
+        <div class="grid">
+                <div class="occ-card reveal ">
+                    <div class="occ-icon-wrap"><i class="fas fa-ring"></i></div>
+                    <div>
+                        <div class="occ-name">Weddings</div>
+                        <div class="occ-desc">Make your special day unforgettable with a stunning supercar arrival.</div>
+                    </div>
+                </div>
+                <div class="occ-card reveal ">
+                    <div class="occ-icon-wrap"><i class="fas fa-heart"></i></div>
+                    <div>
+                        <div class="occ-name">Proposals</div>
+                        <div class="occ-desc">Set the perfect backdrop for the most important question of your life.</div>
+                    </div>
+                </div>
+                <div class="occ-card reveal">
+                    <div class="occ-icon-wrap"><i class="fas fa-graduation-cap"></i></div>
+                    <div>
+                        <div class="occ-name">Graduations</div>
+                        <div class="occ-desc">Celebrate your achievement with the luxury you deserve.</div>
+                    </div>
+                </div>
+                <div class="occ-card reveal ">
+                    <div class="occ-icon-wrap"><i class="fas fa-briefcase"></i></div>
+                    <div>
+                        <div class="occ-name">Corporate Events</div>
+                        <div class="occ-desc">Impress clients and elevate your business with premium transport.</div>
+                    </div>
+                </div>
+                <div class="occ-card reveal ">
+                    <div class="occ-icon-wrap"><i class="fas fa-camera"></i></div>
+                    <div>
+                        <div class="occ-name">Photo Shoots</div>
+                        <div class="occ-desc">Create stunning visuals with our meticulously maintained fleet.</div>
+                    </div>
+                </div>
+                <div class="occ-card reveal ">
+                    <div class="occ-icon-wrap"><i class="fas fa-birthday-cake"></i></div>
+                    <div>
+                        <div class="occ-name">Birthdays</div>
+                        <div class="occ-desc">Mark milestone moments with an experience they'll never forget.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<section id="pricing-page " style="margin-bottom: 50px;">
+    <div class="container">
+       <div class="supercar-text text-center mb-5">
+                    <div class=" perfect ">Transparent Pricing</div>
+
+                    <h1 class="car">Simple, <SPAN class="highlight">Flexible </SPAN>Rates  </h1>
+                                     <p class="sub-text mb-5">No hidden fees. The longer you rent, the more you save. </p>
+                </div>
+               <div class="hourly-bar reveal d-flex justify-content-center justify-content-md-between in">
+            <div class=" hourly-top d-flex" style="gap:20px">
+                <div class="hourly-icon-wrap "><i class="fas fa-calendar-day"></i></div>
+                <div>
+                    <div class="hourly-lbl">Hourly Rate</div>
+                    <div class="hourly-price">£100<sub>/HOUR</sub></div>
+                </div>
+            </div>
+            <div class="hourly-desc">No minimum hours required. Perfect for photo shoots, short experiences or arrivals.
+            </div>
+            <a href="#contact" class="btn-hourly">Book Hourly</a>
+        </div>
+
+        <!--  cardsss -->
+          <div class="row g-3">
+            <div class="col-sm-6 col-md-3 reveal ">
+                <div class="pkg-card">
+                    <div class="pkg-days">3 Days</div>
+                    <div class="pkg-off">20% Off</div>
+                    <div class="pkg-orig">£3,000</div>
+                    <div class="pkg-price">£2,400</div>
+                    <div class="pkg-per">£800/day</div>
+                    <div class="pkg-save">Save £600</div>
+                    <button class="btn-pkg-select" fdprocessedid="vv2cp">Select Package</button>
+                </div>
+            </div>
+            <div class="col-sm-6 col-md-3 reveal ">
+                <div class="pkg-card">
+                    <div class="pkg-days">7 Days</div>
+                    <div class="pkg-off">30% Off</div>
+                    <div class="pkg-orig">£7,000</div>
+                    <div class="pkg-price">£4,900</div>
+                    <div class="pkg-per">£700/day</div>
+                    <div class="pkg-save">Save £2,100</div>
+                    <button class="btn-pkg-select" fdprocessedid="73gn7n">Select Package</button>
+                </div>
+            </div>
+            <div class="col-sm-6 col-md-3 reveal 
+            ">
+                <div class="pkg-card">
+                    <div class="pkg-days">14 Days</div>
+                    <div class="pkg-off">35% Off</div>
+                    <div class="pkg-orig">£14,000</div>
+                    <div class="pkg-price">£9,100</div>
+                    <div class="pkg-per">£650/day</div>
+                    <div class="pkg-save">Save £4,900</div>
+                    <button class="btn-pkg-select" fdprocessedid="i3z3qf">Select Package</button>
+                </div>
+            </div>
+            <div class="col-sm-6 col-md-3 reveal ">
+                <div class="pkg-card">
+                    <div class="pkg-days">30 Days</div>
+                    <div class="pkg-off">40% Off</div>
+                    <div class="pkg-orig">£30,000</div>
+                    <div class="pkg-price">£18,000</div>
+                    <div class="pkg-per">£600/day</div>
+                    <div class="pkg-save">Save £12,000</div>
+                    <button class="btn-pkg-select" fdprocessedid="9zv4zl">Select Package</button>
+                </div>
+            </div>
+        </div>
+<div class="card-bottom text-center
+ mt-3">
+<p style="color:darkgray;"> Professional <strong>chauffeur service </strong>available for weddings and special events —<span class="highlight"> enquire for details</span></p>
+</div>
+                </div>
+                
+    
+</section>
+<section class="contact" style=" background: #100e09; padding: 50px 0 90px;">
+    <div class="container-lg hero-inner w-100 text-center">
+        <div class="hourly-icon-wrap reveal m-auto mb-4 in"><i class="fas fa-calendar-day"></i></div>
+        <p class="hero-label reveal ">READY TO EXPERIENCE</p>
+        <h1 class="hero-title reveal">
+            <div class="car">YOUR UNFORRGETTABLE</div>
+            <div class="car"><span class="highlight">JOURNEY</span> AWAITS</div>
+        </h1>
+        <p class="sub-text">
+            Whether it's a wedding, celebration, or simply treating yourself — experience the thrill of driving a supercar
+            with Vior.
+        </p>
+        <div class="btn-booknow reveal  mt-3">
+            <a href="#contact" class="btn-hero-gold">BOOK Your Experience</a>
+            <a href="#fleet" class="btn-hero-outline">CALL US NOW</a>
+        </div>
+
+        <div class="stats-container d-flex reveal justify-content-center align-items-center mt-5 gap-5 in">
+
+            <div class="stat-item text-center">
+                <h2 class="stat-number">100<span>+</span></h2>
+                <p class="stat-text">HAPPY CLIENTS</p>
+            </div>
+
+            <div class="stat-item text-center">
+                <div class="d-flex align-items-center justify-content-center">
+                    <h2 class="stat-number mb-0">5</h2>
+                    <i class="bi bi-star-fill stat-star ms-2"></i>
+                </div>
+                <p class="stat-text mt-1">RATING</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container-lg">
+        <div class="row g-4">
+            <div class="col-lg-3 col-sm-4 ">
+                <div class="d-flex align-items-center   logo-box gap-2 mb-2" style="max-width: 260px">
+                    <img src="https://viorrentals.com/website/images/logo.png" alt="logo" width="100">
+                </div>
+                <!-- <div class="foot-tagline">Premium Supercar Rental</div> -->
+                <p class="foot-desc">Premius supercar rental for those who believe driving should be more than transport -: should be an experience </p>
+                <div class="socials">
+                    <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-btn"><i class="fab fa-twitter"></i></a>
+                    <!-- <a href="#" class="social-btn"><i class="fab fa-whatsapp"></i></a> -->
+                </div>
+            </div>
+            <div class="col-6 col-sm-4 col-lg-3">
+                <div class="foot-head">QUICK LINKS</div>
+                <a href="https://viorrentals.com/" class="foot-link">Home</a>
+                <a href="https://viorrentals.com/#supercar" class="foot-link">Hire A Supercar</a>
+                <a href="https://viorrentals.com/#car" class="foot-link">Hire A Car</a>
+                <a href="https://viorrentals.com/#chauffeur" class="foot-link">Chauffeur Driven</a>
+            </div>
+            <div class="col-6 col-sm-4 col-lg-3">
+                <div class="foot-head">LEGAL</div>
+                <a href="#" class="foot-link">Terms &amp; Conditions</a>
+                <a href="#" class="foot-link">Privacy Policy</a>
+                <a href="#" class="foot-link">Rental Agreement</a>
+            </div>
+            <div class="col-lg-3  col-sm-12">
+                <a name="contact"></a>
+                <div class="foot-head mb-4">CONTACT US</div>
+                <div class="contact-list">
+                    <div class="contact-item d-flex align-items-center mb-4">
+                        <div class="contact-icon">
+                            <i class="bi bi-telephone-outbound"></i>
+                        </div>
+                        <div class="contact-info ms-3">
+                            <span class="contact-label">CALL US ANYTIME</span>
+                            <a href="tel:" class="contact-link">+44 7XXX XXX XXX</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item d-flex align-items-center mb-4">
+                        <div class="contact-icon">
+                            <i class="bi bi-envelope"></i>
+                        </div>
+                        <div class="contact-info ms-3">
+                            <span class="contact-label">EMAIL US</span>
+                            <a href="mailto:noreply@viorrentals.com" class="contact-link">noreply@viorrentals.com</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item d-flex align-items-center">
+                        <div class="contact-icon">
+                            <i class="bi bi-geo-alt"></i>
+                        </div>
+                        <div class="contact-info ms-3">
+                            <span class="contact-label">BASED IN</span>
+                            <p class="contact-text mb-0">United Kingdom</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="foot-copy text-white">
+            <span>© 2026 Vior Rentals. All rights reserved.</span>
+        </div>
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+function revealNow() {
+  console.log("reveal run"); // debug
+
+  document.querySelectorAll(".reveal").forEach(el => {
+    let top = el.getBoundingClientRect().top;
+    let height = window.innerHeight;
+
+    if (top < height - 100) {
+      el.classList.add("in");
+    }
+  });
+}
+
+// page load pe
+window.onload = revealNow;
+
+// scroll pe
+window.addEventListener("scroll", revealNow);
+
+// navbar
+window.addEventListener("scroll", function () {
+  const nav = document.getElementById("mainNav");
+  if (nav) {
+    nav.classList.toggle("scrolled", window.scrollY > 60);
+  }
+});
+</script>
+</body>
+
+</html>
